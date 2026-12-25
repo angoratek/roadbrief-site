@@ -5,9 +5,8 @@ permalink: /privacy/
 
 # Privacy policy — Roadbrief
 
-**Effective 2026-12-23.** This policy describes the installed iOS and Android apps published
-as Roadbrief (legal/product name: Tahoe Road Briefing). The app has no accounts, no
-telemetry, no advertising, and no custom backend.
+**Effective 2026-12-24.** This policy describes the installed iOS and Android apps published
+as Roadbrief. The app has no accounts, no telemetry, no advertising, and no custom backend.
 
 ## What the app stores on your device
 
@@ -65,4 +64,4 @@ Material changes will be published in this file with a new effective date and no
 
 ## Contact
 
-Open an issue at <https://github.com/angoratek/tahoe-road-brief/issues>.
+Open an issue at <https://github.com/angoratek/roadbrief-site/issues>.
